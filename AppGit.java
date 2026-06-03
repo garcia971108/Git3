@@ -7,7 +7,8 @@ public class AppGit {
         notaexamen = scanner.nextFloat ();
         while (notaexamen<0 || notaexamen>10){
             System.out.println ("Nota no Valida");
-            System.out.println("Introduzca la nota del examen:");
+            //validando notas.
+            System.out.println("Introduce tu nota del examen (0-10):");
             notaexamen = scanner.nextFloat(); 
         }
         if(notaexamen<5){
